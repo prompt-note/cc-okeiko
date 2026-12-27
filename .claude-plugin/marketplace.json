@@ -1,0 +1,14 @@
+{
+  "name": "cc-okeiko",
+  "description": "Claude Codeを、手を動かしながら1章ずつ学べる非公式のお稽古プラグイン",
+  "owner": {
+    "name": "prompt-note"
+  },
+  "plugins": [
+    {
+      "name": "cc-okeiko",
+      "source": "./",
+      "description": "Claude Codeを、手を動かしながら1章ずつ学べる非公式のお稽古プラグイン"
+    }
+  ]
+}

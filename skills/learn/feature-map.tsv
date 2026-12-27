@@ -1,0 +1,238 @@
+overview	context	Overview
+quickstart	context	Quickstart
+how-claude-code-works	context	How Claude Code works
+context-window	context	Explore the context window
+prompt-caching	context	How Claude Code uses prompt caching
+tools-reference	context	Tools reference
+glossary	context	Glossary
+common-workflows	prompting	Common workflows
+prompt-library	prompting	Prompt library
+best-practices	prompting	Best practices for Claude Code
+goal	prompting	Keep Claude working toward a goal
+sessions	sessions	Manage sessions
+commands	sessions	Commands
+interactive-mode	sessions	Interactive mode
+checkpointing	sessions	Checkpointing
+memory	memory	How Claude remembers your project
+claude-directory	settings	Explore the .claude directory
+debug-your-config	settings	Debug your configuration
+settings	settings	Settings files and precedence
+settings-reference	settings	All settings
+settings-example	settings	Example settings files
+cli-reference	settings	CLI reference
+env-vars	settings	Environment variables
+permissions	permissions	Configure permissions
+permission-modes	permissions	Choose a permission mode
+sandboxing	permissions	Bash sandboxing overview
+features-overview	skills	Extend Claude Code
+skills	skills	Extend Claude with skills
+hooks-guide	hooks	Automate actions with hooks
+hooks	hooks	Hooks reference
+mcp-quickstart	mcp	Connect to MCP servers
+mcp	mcp	Connect Claude Code to tools via MCP
+sub-agents	subagents	Create custom subagents
+agents	parallel	Run agents in parallel
+worktrees	parallel	Run parallel sessions with worktrees
+routines	automation	Automate work with scheduled tasks
+desktop-scheduled-tasks	automation	Schedule recurring tasks in Claude Code Desktop
+scheduled-tasks	automation	Run prompts on a schedule
+headless	automation	Run Claude Code programmatically
+deep-links	automation	Launch sessions from links
+plugins/overview	plugins	Plugins overview
+plugins/install	plugins	Install and manage plugins
+plugins/anthropic-marketplaces	plugins	Anthropic's marketplaces
+plugins/security	plugins	Plugin security and trust
+plugins/create	plugins	Create a Claude Code plugin
+plugins/components	plugins	Add components to a plugin
+plugins/publish	plugins	Publish and distribute a plugin
+plugins/manifest-reference	plugins	Plugin manifest reference
+plugins/cli-reference	plugins	Plugin commands reference
+costs	models-costs	Manage costs effectively
+auto-mode-classifier-billing	models-costs	Auto mode classifier request charges
+model-config	models-costs	Model configuration
+fast-mode	models-costs	Speed up responses with fast mode
+advisor	models-costs	Escalate hard decisions with the advisor tool
+code-mode	models-costs	Run tool calls from code with Code Mode
+output-styles	interface	Output styles
+terminal-config	interface	Configure your terminal for Claude Code
+fullscreen	interface	Fullscreen rendering
+accessibility	interface	Use Claude Code with a screen reader
+voice-dictation	interface	Voice dictation
+statusline	interface	Customize your status line
+keybindings	interface	Customize keyboard shortcuts
+platforms	local-surfaces	Platforms and integrations
+chrome	local-surfaces	Use Claude Code with Chrome
+computer-use	local-surfaces	Let Claude use your computer from the CLI
+jetbrains	local-surfaces	JetBrains IDEs
+desktop-quickstart	local-surfaces	Get started with the desktop app
+desktop	local-surfaces	Desktop application
+desktop-ssh	local-surfaces	SSH sessions in Claude Desktop
+desktop-ssh-troubleshooting	local-surfaces	Troubleshoot SSH sessions in Claude Desktop
+desktop-linux	local-surfaces	Claude Desktop on Linux (beta)
+desktop-wsl	local-surfaces	Claude Code Desktop in WSL
+desktop-ios-simulator	local-surfaces	Test iOS apps in the simulator
+vs-code	local-surfaces	Use Claude Code in VS Code
+vs-code-guide	local-surfaces	Use the VS Code extension
+vs-code-settings	local-surfaces	VS Code extension settings and shortcuts
+vs-code-troubleshooting	local-surfaces	Troubleshoot the VS Code extension
+remote-control	remote-sharing	Continue local sessions from any device with Remote Control
+claude-projects	remote-sharing	Let Claude coordinate ongoing work with Projects
+mobile	remote-sharing	Claude Code on mobile
+claude-tag	remote-sharing	Claude Tag
+web-quickstart	remote-sharing	Get started with Claude Code in the cloud
+claude-code-on-the-web	remote-sharing	Use Claude Code in the cloud
+share-sessions	remote-sharing	Share a cloud or Remote Control session
+artifacts	remote-sharing	Share session output as artifacts
+channels	remote-sharing	Push events into a running session with channels
+cloud-environments	remote-sharing	Configure cloud environments
+channels-reference	remote-sharing	Channels reference
+claude-ship	review-github	Claude Ship
+github-enterprise-server	review-github	Claude Code with GitHub Enterprise Server
+code-review	review-github	Code Review
+code-review-setup	review-github	Set up Code Review
+code-review-customize	review-github	Customize Code Review
+code-review-pull-requests	review-github	Read and request reviews on a pull request
+code-review-costs	review-github	Code Review costs and usage
+code-review-troubleshooting	review-github	Troubleshoot Code Review
+pr-steward	review-github	PR Steward
+pr-steward-setup	review-github	Set up PR Steward
+pr-steward-pull-requests	review-github	Work with PR Steward on a pull request
+pr-steward-security	review-github	What PR Steward can access
+pr-steward-troubleshooting	review-github	Troubleshoot PR Steward
+approvals	review-github	Claude Approvals
+approvals-setup	review-github	Set up Claude Approvals
+approvals-pull-requests	review-github	Work with Claude Approvals on a pull request
+approvals-github-rules	review-github	Claude Approvals and your GitHub rules
+approvals-policy	review-github	Claude Approvals policy file reference
+approvals-classifiers	review-github	Claude Approvals classifiers
+approvals-troubleshooting	review-github	Troubleshoot Claude Approvals
+ship-command	review-github	Get a pull request ready with /ship and /steward
+ship-command-troubleshooting	review-github	Troubleshoot /ship and /steward
+code-review-local	review-github	Review locally with /code-review
+eval-builder	review-github	Test and tune code review with /eval-builder
+ultrareview	review-github	Find bugs with ultrareview
+github-actions	review-github	Claude Code GitHub Actions
+github-actions-cloud-providers	review-github	Use Claude Code GitHub Actions with cloud providers
+gitlab-ci-cd	review-github	Claude Code GitLab CI/CD
+security-guidance	security-advanced	Catch security issues as Claude writes code
+claude-security	security-advanced	Scan your codebase for vulnerabilities
+devcontainer	security-advanced	Development containers
+security	security-advanced	Security
+data-usage	security-advanced	Data usage
+sandbox-environments	security-advanced	Choose a sandbox environment
+sandbox-setup	security-advanced	Set up Bash sandboxing
+sandbox-reference	security-advanced	Bash sandboxing reference
+sandbox-troubleshooting	security-advanced	Troubleshoot Bash sandboxing
+legal-and-compliance	security-advanced	Legal and compliance
+agent-view	parallel-advanced	Manage multiple agents with agent view
+agent-teams	parallel-advanced	Orchestrate teams of Claude Code sessions
+cross-session-messaging	parallel-advanced	Message your other Claude Code sessions
+workflows	parallel-advanced	Orchestrate subagents at scale with dynamic workflows
+plugins/code-intelligence	plugins-advanced	Code intelligence plugins
+plugins/dependencies	plugins-advanced	Plugin dependencies
+plugin-evals	plugins-advanced	Test plugins with evals
+plugins/measure	plugins-advanced	Measure plugin cost and usage
+plugins/cli-hints	plugins-advanced	Recommend your plugin from your CLI
+plugins/mods/overview	plugins-advanced	Mods overview
+plugins/mods/create	plugins-advanced	Create a mod
+plugins/mods/reference	plugins-advanced	Mods reference
+plugins/mods/interface	plugins-advanced	Draw in the interface with a mod
+plugins/mods/gallery	plugins-advanced	Interface gallery for mods
+plugins/mods/events	plugins-advanced	React to events with a mod
+plugins/mods/api	plugins-advanced	Use the mods API
+plugins/mods/test	plugins-advanced	Test a mod
+plugins/mods/troubleshoot	plugins-advanced	Troubleshoot a mod
+plugins/create-marketplace	plugins-advanced	Create a marketplace
+plugins/host-marketplace	plugins-advanced	Host and maintain a marketplace
+plugins/relevance	plugins-advanced	Recommend plugins for your org
+plugins/troubleshooting	plugins-advanced	Troubleshoot plugins
+plugins/loading	plugins-advanced	Plugin loading reference
+plugins/marketplace-reference	plugins-advanced	Marketplace reference
+agent-sdk/overview	agent-sdk	Agent SDK overview
+agent-sdk/quickstart	agent-sdk	Quickstart
+agent-sdk/migration-guide	agent-sdk	Migrate to Claude Agent SDK
+agent-sdk/troubleshooting	agent-sdk	Troubleshoot the Agent SDK
+agent-sdk/configuration	agent-sdk	Configure your agent
+agent-sdk/examples	agent-sdk	Examples
+agent-sdk/agent-loop	agent-sdk	How the agent loop works
+agent-sdk/claude-code-features	agent-sdk	Use Claude Code features in the SDK
+agent-sdk/sessions	agent-sdk	Work with sessions
+agent-sdk/session-storage	agent-sdk	Persist sessions to external storage
+agent-sdk/streaming-vs-single-mode	agent-sdk	Send messages to a running agent
+agent-sdk/user-input	agent-sdk	Handle approvals and user input
+agent-sdk/streaming-output	agent-sdk	Stream responses in real-time
+agent-sdk/structured-outputs	agent-sdk	Get structured output from agents
+agent-sdk/custom-tools	agent-sdk	Give Claude custom tools
+agent-sdk/mcp	agent-sdk	Connect to external tools with MCP
+agent-sdk/tool-search	agent-sdk	Scale to many tools with tool search
+agent-sdk/subagents	agent-sdk	Subagents in the SDK
+agent-sdk/modifying-system-prompts	agent-sdk	Modifying system prompts
+agent-sdk/skills	agent-sdk	Extend agents with skills
+agent-sdk/plugins	agent-sdk	Plugins in the SDK
+agent-sdk/permissions	agent-sdk	Configure permissions
+agent-sdk/hooks	agent-sdk	Intercept and control agent behavior with hooks
+agent-sdk/file-checkpointing	agent-sdk	Rewind file changes with checkpointing
+agent-sdk/cost-tracking	agent-sdk	Track cost and usage
+agent-sdk/observability	agent-sdk	Observability with OpenTelemetry
+agent-sdk/todo-tracking	agent-sdk	Track todos
+agent-sdk/hosting	agent-sdk	Hosting the Agent SDK
+agent-sdk/secure-deployment	agent-sdk	Securely deploying AI agents
+agent-sdk/typescript	agent-sdk	Agent SDK reference - TypeScript
+agent-sdk/typescript-v2-preview	agent-sdk	TypeScript SDK V2 session API (removed)
+agent-sdk/python	agent-sdk	Agent SDK reference - Python
+changelog	large-scale	Claude Code changelog
+large-codebases	large-scale	Set up Claude Code in a monorepo or large codebase
+troubleshoot-install	large-scale	Troubleshoot installation and login
+troubleshooting	large-scale	Troubleshooting
+errors	large-scale	Error reference
+setup	large-scale	Advanced setup
+authentication	large-scale	Authentication
+desktop-ssh-admin	organization	Manage SSH sessions for your organization
+plugins/org	organization	Manage Claude Code plugins for your organization
+plugins/mods/admin	organization	Manage mods for your organization
+admin-setup	organization	Set up Claude Code for your organization
+managed-settings	organization	Deploy managed settings
+server-managed-settings	organization	Configure server-managed settings
+managed-mcp	organization	Control MCP server access for your organization
+auto-mode-config	organization	Configure auto mode
+sandbox-admin-config	organization	Require Bash sandboxing for your organization
+third-party-integrations	organization	Enterprise deployment overview
+feature-availability	organization	Feature availability
+amazon-bedrock	organization	Claude Code on Amazon Bedrock
+claude-platform-on-aws	organization	Claude Code on Claude Platform on AWS
+claude-models-on-google-cloud-anthropic-managed	organization	Claude Code with Claude Models on Google Cloud (Anthropic managed)
+google-vertex-ai	organization	Claude Code on Google Cloud's Agent Platform
+microsoft-foundry	organization	Claude Code on Microsoft Foundry
+network-config	organization	Enterprise network configuration
+corporate-launcher	organization	Run Claude Code behind a corporate launcher
+gateways	organization	Run Claude Code through a gateway
+claude-apps-gateway	organization	Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry
+claude-apps-gateway-config	organization	Claude apps gateway configuration
+claude-apps-gateway-spend-limits	organization	Claude apps gateway spend limits
+claude-apps-gateway-deploy	organization	Claude apps gateway deployment and operations
+claude-apps-gateway-on-aws	organization	Deploy Claude apps gateway on AWS
+claude-apps-gateway-on-gcp	organization	Deploy Claude apps gateway on Google Cloud
+llm-gateway	organization	Other LLM gateways
+llm-gateway-connect	organization	Connect Claude Code to an LLM gateway
+llm-gateway-rollout	organization	Roll out an LLM gateway for your organization
+llm-gateway-protocol	organization	Claude Code gateway compatibility guide
+monitoring-usage	organization	Monitoring
+analytics	organization	Track team usage with analytics
+zero-data-retention	organization	Zero data retention
+hipaa-setup	organization	Set up Claude Code for a HIPAA-ready organization
+champion-kit	organization	Champion kit
+self-hosted-environments	organization	Self-hosted environments
+self-hosted-environments-quickstart	organization	Self-hosted environments quickstart
+self-hosted-environments-deploy	organization	Deploy self-hosted environments to production
+self-hosted-environments-configuration	organization	Customize sessions in self-hosted environments
+self-hosted-environments-testing	organization	Test self-hosted environments end to end
+self-hosted-environments-reference	organization	Self-hosted environments reference
+self-hosted-environments-identity	organization	Verify session identity in self-hosted environments
+self-hosted-agent-proxy	organization	Self-hosted Agent Proxy
+self-hosted-agent-proxy-setup	organization	Set up the self-hosted Agent Proxy
+self-hosted-agent-proxy-deploy	organization	Deploy the self-hosted Agent Proxy to production
+self-hosted-agent-proxy-credentials	organization	Credentials for the self-hosted Agent Proxy
+self-hosted-agent-proxy-hooks	organization	Request hooks and redaction for the self-hosted Agent Proxy
+self-hosted-agent-proxy-data	organization	What the self-hosted Agent Proxy sends to Anthropic
+self-hosted-agent-proxy-troubleshooting	organization	Update and troubleshoot the self-hosted Agent Proxy
+self-hosted-agent-proxy-reference	organization	Self-hosted Agent Proxy reference
