@@ -5,9 +5,18 @@ Claude Codeを、手を動かしながら1章ずつ学べるお稽古プラグ�
 > [!NOTE]
 > 個人が作っている非公式のプラグインです。Anthropicとは関係ありません。現在は開発中です。
 
+## 必要なもの
+
+- Claude Code v2.1.292以降
+- `git`
+
+Claude Codeのバージョンは `claude --version` で確認できます。古い場合は `claude update` で更新してください。
+
+レッスン中の使用量は、利用者のプランやAPIの使用量に含まれます。
+
 ## 使い方
 
-Claude Codeが必要です。レッスン中の使用量は、利用者のプランやAPIの使用量に含まれます。
+ターミナルで次のコマンドを実行して、インストールします。
 
 ```bash
 claude plugin install cc-okeiko --marketplace prompt-note/cc-okeiko
@@ -41,3 +50,7 @@ claude plugin update cc-okeiko@cc-okeiko
 - 機能マップを使うとき、公式ドキュメントの目次を取得して、新しいページがないかを調べます。進捗や設定が送られることはありません
 - 練習用のファイルを作ることがあります。既存の設定を変える前には確認するよう、Claudeに指示しています
 - 自動で動くHooksや、外部のMCPサーバーは含みません
+
+## ライセンス
+
+[MIT License](LICENSE)
