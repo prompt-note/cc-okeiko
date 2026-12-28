@@ -5,6 +5,9 @@ context-window	context	Explore the context window
 prompt-caching	context	How Claude Code uses prompt caching
 tools-reference	context	Tools reference
 glossary	context	Glossary
+permissions	permissions	Configure permissions
+permission-modes	permissions	Choose a permission mode
+sandboxing	permissions	Bash sandboxing overview
 common-workflows	prompting	Common workflows
 prompt-library	prompting	Prompt library
 best-practices	prompting	Best practices for Claude Code
@@ -21,9 +24,6 @@ settings-reference	settings	All settings
 settings-example	settings	Example settings files
 cli-reference	settings	CLI reference
 env-vars	settings	Environment variables
-permissions	permissions	Configure permissions
-permission-modes	permissions	Choose a permission mode
-sandboxing	permissions	Bash sandboxing overview
 features-overview	skills	Extend Claude Code
 skills	skills	Extend Claude with skills
 hooks-guide	hooks	Automate actions with hooks
