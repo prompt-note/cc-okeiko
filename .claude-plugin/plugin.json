@@ -1,7 +1,7 @@
 {
   "name": "cc-okeiko",
   "displayName": "Claude Codeのお稽古（非公式）",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Claude Codeを、手を動かしながら1章ずつ学べる非公式のお稽古プラグイン",
   "author": {
     "name": "prompt-note"
